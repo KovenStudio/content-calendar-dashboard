@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#182331">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Calendario de contenido</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-180.png">
+  <link rel="icon" type="image/png" href="./icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="shell mast"><div><p class="eyebrow">YOUTUBE · CDMX</p><h1>Calendario de contenido</h1></div><span class="mast-mark" aria-hidden="true">▦</span></header>
+  <main id="app" class="shell">
+    <section class="hero" id="summary" aria-live="polite"><p>Cargando calendario…</p></section>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <section class="panel calendar" aria-label="Calendario">
+      <div class="toolbar">
+        <div class="date-nav"><button type="button" id="previous" aria-label="Periodo anterior">‹</button><button type="button" id="today">Hoy</button><button type="button" id="next" aria-label="Periodo siguiente">›</button></div>
+        <div class="segmented" role="group" aria-label="Vista"><button type="button" id="month" aria-pressed="true">Mes</button><button type="button" id="week" aria-pressed="false">Semana</button></div>
+        <label for="filter" class="visually-hidden">Canal</label><select id="filter"><option value="">Todos los canales</option></select>
+      </div>
+      <h2 id="period"></h2>
+      <div id="grid" class="calendar-grid" aria-labelledby="period"></div>
+      <div class="legend" aria-label="Leyenda"><span class="sample published">Publicado</span><span class="sample scheduled">Programado</span><span class="sample planned">Por confirmar</span><span>⚒ Producción</span></div>
+    </section>
+    <section class="panel day-detail" id="day-detail" aria-live="polite" aria-label="Detalle del día"></section>
+    <section aria-labelledby="weekly"><h2 id="weekly">Actividad semanal por cuenta</h2><div id="cards" class="cards"></div></section>
+    <footer><a id="ics" href="../out/production_calendar.ics" download>Exportar días de trabajo y vencimientos (.ics)</a></footer>
+  </main>
+</body>
+</html>

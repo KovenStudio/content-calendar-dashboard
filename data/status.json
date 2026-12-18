@@ -1,0 +1,385 @@
+{
+  "today": "2026-12-18",
+  "weekStart": "2026-12-14",
+  "dashboardUrl": "https://kovenstudio.github.io/content-calendar-dashboard/web/",
+  "daysOffRemaining": 0,
+  "nextWork": {
+    "date": "2026-12-18",
+    "key": "physics-elsewhere",
+    "channel": "Physics Elsewhere",
+    "title": "Producir contenido"
+  },
+  "production": [
+    {
+      "date": "2026-12-18",
+      "key": "physics-elsewhere",
+      "channel": "Physics Elsewhere",
+      "title": "Producir contenido"
+    },
+    {
+      "date": "2026-12-19",
+      "key": "penn",
+      "channel": "Penn",
+      "title": "EP02"
+    }
+  ],
+  "channels": [
+    {
+      "key": "penn",
+      "name": "Penn",
+      "handle": "@PennDrawsHistory",
+      "color": "#D99831",
+      "publishedThisWeek": 1,
+      "activeDays": [
+        "2026-12-18"
+      ],
+      "coveredThrough": "2026-12-21",
+      "traffic": "VERDE",
+      "workDate": "2026-12-19",
+      "feedState": "ok"
+    },
+    {
+      "key": "paperlumen",
+      "name": "Paperlumen",
+      "handle": "@paperlumen",
+      "color": "#658DED",
+      "publishedThisWeek": 15,
+      "activeDays": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "coveredThrough": null,
+      "traffic": "SIN DATOS",
+      "workDate": null,
+      "feedState": "ok"
+    },
+    {
+      "key": "physics-elsewhere",
+      "name": "Physics Elsewhere",
+      "handle": "@physicselsewhere",
+      "color": "#36A88A",
+      "publishedThisWeek": 5,
+      "activeDays": [
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "coveredThrough": "2026-12-18",
+      "traffic": "ROJO",
+      "workDate": "2026-12-18",
+      "feedState": "ok"
+    },
+    {
+      "key": "bloxfable",
+      "name": "BloxFable",
+      "handle": "@bloxfable-e1i",
+      "color": "#AD77DB",
+      "publishedThisWeek": 0,
+      "activeDays": [],
+      "coveredThrough": null,
+      "traffic": "SIN DATOS",
+      "workDate": null,
+      "feedState": "ok"
+    },
+    {
+      "key": "velvet-block",
+      "name": "Velvet Block",
+      "handle": "@velvet-block",
+      "color": "#DF7685",
+      "publishedThisWeek": 0,
+      "activeDays": [],
+      "coveredThrough": null,
+      "traffic": "SIN DATOS",
+      "workDate": null,
+      "feedState": "ok"
+    },
+    {
+      "key": "scenario-zero",
+      "name": "Scenario Zero",
+      "handle": null,
+      "color": "#78A44E",
+      "publishedThisWeek": 0,
+      "activeDays": [],
+      "coveredThrough": null,
+      "traffic": "SIN DATOS",
+      "workDate": null,
+      "feedState": "Sin actualización"
+    }
+  ],
+  "days": {
+    "2026-12-18": [
+      {
+        "key": "penn",
+        "channel": "Penn",
+        "color": "#D99831",
+        "published": 1,
+        "scheduled": 1,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Video programado",
+            "state": "scheduled"
+          },
+          {
+            "title": "Why Did Ancient Humans Have Better Teeth Than Us?",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=8GHT4lud-SA"
+          }
+        ]
+      },
+      {
+        "key": "paperlumen",
+        "channel": "Paperlumen",
+        "color": "#658DED",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Lightning Hit Their Rocket. Twice.",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=Ts1ulyLuMLA"
+          }
+        ]
+      },
+      {
+        "key": "physics-elsewhere",
+        "channel": "Physics Elsewhere",
+        "color": "#36A88A",
+        "published": 4,
+        "scheduled": 5,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "What If Air Stopped Carrying Sound?",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=IAa2EXhOB_Q"
+          },
+          {
+            "title": "Video programado",
+            "state": "scheduled"
+          },
+          {
+            "title": "Video programado",
+            "state": "scheduled"
+          },
+          {
+            "title": "What If Mirrors Were One Second Late?",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=pSn9AEWHhlE"
+          },
+          {
+            "title": "Video programado",
+            "state": "scheduled"
+          },
+          {
+            "title": "What If Shadows Had Weight?",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=kW5BYgNbFqc"
+          },
+          {
+            "title": "Video programado",
+            "state": "scheduled"
+          },
+          {
+            "title": "What If Your Bike Had Square Wheels?",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=qjjgK-rRQgQ"
+          },
+          {
+            "title": "Video programado",
+            "state": "scheduled"
+          }
+        ]
+      }
+    ],
+    "2026-12-19": [
+      {
+        "key": "penn",
+        "channel": "Penn",
+        "color": "#D99831",
+        "published": 0,
+        "scheduled": 1,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Video programado",
+            "state": "scheduled"
+          }
+        ]
+      }
+    ],
+    "2026-12-21": [
+      {
+        "key": "penn",
+        "channel": "Penn",
+        "color": "#D99831",
+        "published": 0,
+        "scheduled": 1,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Video programado",
+            "state": "scheduled"
+          }
+        ]
+      }
+    ],
+    "2026-12-15": [
+      {
+        "key": "paperlumen",
+        "channel": "Paperlumen",
+        "color": "#658DED",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "The Cone That Rolled Uphill",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=sas2L5bXBFs"
+          }
+        ]
+      }
+    ],
+    "2026-12-16": [
+      {
+        "key": "paperlumen",
+        "channel": "Paperlumen",
+        "color": "#658DED",
+        "published": 10,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "She Locked Herself in a Barrel to Pay Rent",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=3i-VMFiEibA"
+          },
+          {
+            "title": "The Bridge That Lost Its Supports",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=td3CvOP2sv8"
+          },
+          {
+            "title": "The Man Who Flew a Lawn Chair",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=VsvsdN7RY4s"
+          },
+          {
+            "title": "The Orange That Sank When It Got Lighter",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=Jic4oEzoMDM"
+          },
+          {
+            "title": "The Paper Race",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=cILajojRBbY"
+          },
+          {
+            "title": "The Wheel That Lost Before It Moved",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=FkRi85P2UGk"
+          },
+          {
+            "title": "Why a Hiker Put His Drink in a Sock",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=JhMhkTX93u4"
+          },
+          {
+            "title": "Why a Spoon Sounds Like a Bell Through a String",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=hBtF3_O3elg"
+          },
+          {
+            "title": "Why These Forks Refuse to Fall",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=jmU2lxcd_lg"
+          },
+          {
+            "title": "Why This Spinning Wheel Falls Sideways",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=FEkaDODN3Wc"
+          }
+        ]
+      }
+    ],
+    "2026-12-17": [
+      {
+        "key": "paperlumen",
+        "channel": "Paperlumen",
+        "color": "#658DED",
+        "published": 3,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "All 4 Engines Died at 37,000 Feet",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=YBKs-BWiQpA"
+          },
+          {
+            "title": "He Carried a Man Across Niagara on a Rope",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=eu1RLmXTRS4"
+          },
+          {
+            "title": "Why an Orange Sinks After You Peel It",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=oFY7Z8Torww"
+          }
+        ]
+      },
+      {
+        "key": "physics-elsewhere",
+        "channel": "Physics Elsewhere",
+        "color": "#36A88A",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "What If Your Umbrella Kept Every Drop?",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=tReYChGvho8"
+          }
+        ]
+      }
+    ],
+    "2026-12-04": [
+      {
+        "key": "bloxfable",
+        "channel": "BloxFable",
+        "color": "#AD77DB",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Everyone Had a Safe Sector Except Me #Shorts",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=AC745KT0o6U"
+          }
+        ]
+      }
+    ],
+    "2026-12-10": [
+      {
+        "key": "velvet-block",
+        "channel": "Velvet Block",
+        "color": "#DF7685",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "In This World, Zero Vanishes",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=nEqXUGVs4DM"
+          }
+        ]
+      }
+    ]
+  }
+}
