@@ -17,13 +17,20 @@ function checked(data) {
   return data;
 }
 async function getStatus() {
-  const fm = FileManager.iCloud();
-  const file = fm.joinPath(fm.joinPath(fm.documentsDirectory(),'content-calendar'),'status.json');
-  let local;
+  const statusPath = fm => fm.joinPath(fm.joinPath(fm.documentsDirectory(),'content-calendar'),'status.json');
+  const newer = (a,b) => !a || b.today >= a.today ? b : a;
+  let local, cache;
   try {
-    if (fm.fileExists(file)) {
-      if (!fm.isFileDownloaded(file)) await fm.downloadFileFromiCloud(file);
-      local = checked(JSON.parse(fm.readString(file)));
+    cache = FileManager.local();
+    const file = statusPath(cache);
+    if (cache.fileExists(file)) local = checked(JSON.parse(cache.readString(file)));
+  } catch (_) {}
+  try {
+    const cloud = FileManager.iCloud();
+    const file = statusPath(cloud);
+    if (cloud.fileExists(file)) {
+      if (!cloud.isFileDownloaded(file)) await cloud.downloadFileFromiCloud(file);
+      local = newer(local,checked(JSON.parse(cloud.readString(file))));
     }
   } catch (_) {}
   if (/^https:\/\//i.test(remoteStatusUrl)) {
@@ -31,7 +38,14 @@ async function getStatus() {
       const request = new Request(remoteStatusUrl);
       request.timeoutInterval = 6;
       const remote = checked(await request.loadJSON());
-      if (!local || remote.today >= local.today) return remote;
+      if (cache) {
+        try {
+          const folder = cache.joinPath(cache.documentsDirectory(),'content-calendar');
+          if (!cache.fileExists(folder)) cache.createDirectory(folder,true);
+          cache.writeString(statusPath(cache),JSON.stringify(remote));
+        } catch (_) {}
+      }
+      return newer(local,remote);
     } catch (_) {}
   }
   if (local) return local;
