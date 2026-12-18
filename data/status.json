@@ -47,7 +47,7 @@
       "name": "Penn",
       "handle": "@PennDrawsHistory",
       "color": "#D99831",
-      "publishedThisWeek": 1,
+      "publishedThisWeek": 2,
       "activeDays": [
         "2026-12-18"
       ],
@@ -78,7 +78,7 @@
       "name": "Physics Elsewhere",
       "handle": "@physicselsewhere",
       "color": "#36A88A",
-      "publishedThisWeek": 5,
+      "publishedThisWeek": 10,
       "activeDays": [
         "2026-12-17",
         "2026-12-18"
@@ -131,13 +131,14 @@
         "key": "penn",
         "channel": "Penn",
         "color": "#D99831",
-        "published": 1,
-        "scheduled": 1,
+        "published": 2,
+        "scheduled": 0,
         "planned": 0,
         "videos": [
           {
-            "title": "Video programado",
-            "state": "scheduled"
+            "title": "Why Ancient Humans Had Far Fewer Cavities Than Us #shorts",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=xBEo2rr8H6g"
           },
           {
             "title": "Why Did Ancient Humans Have Better Teeth Than Us?",
@@ -165,8 +166,8 @@
         "key": "physics-elsewhere",
         "channel": "Physics Elsewhere",
         "color": "#36A88A",
-        "published": 4,
-        "scheduled": 5,
+        "published": 9,
+        "scheduled": 0,
         "planned": 0,
         "videos": [
           {
@@ -175,12 +176,14 @@
             "url": "https://www.youtube.com/watch?v=IAa2EXhOB_Q"
           },
           {
-            "title": "Video programado",
-            "state": "scheduled"
+            "title": "What If Every Button Worked Three Seconds Late?",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=OnilVWgQ8To"
           },
           {
-            "title": "Video programado",
-            "state": "scheduled"
+            "title": "What If Glass Bent Like Paper?",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=W-tJOp4a9To"
           },
           {
             "title": "What If Mirrors Were One Second Late?",
@@ -188,8 +191,9 @@
             "url": "https://www.youtube.com/watch?v=pSn9AEWHhlE"
           },
           {
-            "title": "Video programado",
-            "state": "scheduled"
+            "title": "What If Raindrops Bounced Instead of Splashing?",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=pYo6FTfKwBc"
           },
           {
             "title": "What If Shadows Had Weight?",
@@ -197,8 +201,9 @@
             "url": "https://www.youtube.com/watch?v=kW5BYgNbFqc"
           },
           {
-            "title": "Video programado",
-            "state": "scheduled"
+            "title": "What If Snowballs Could Not Melt Until Sunset?",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=mnVnuMO9fzU"
           },
           {
             "title": "What If Your Bike Had Square Wheels?",
@@ -206,8 +211,9 @@
             "url": "https://www.youtube.com/watch?v=qjjgK-rRQgQ"
           },
           {
-            "title": "Video programado",
-            "state": "scheduled"
+            "title": "What If Your Jeans Shrunk With Every Step?",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=JFl2HeAPwXs"
           }
         ]
       }
