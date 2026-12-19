@@ -1,41 +1,41 @@
 {
-  "today": "2026-12-18",
+  "today": "2026-12-19",
   "weekStart": "2026-12-14",
   "dashboardUrl": "https://kovenstudio.github.io/content-calendar-dashboard/web/",
-  "daysOffRemaining": 0,
+  "daysOffRemaining": 2,
   "nextWork": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "key": "paperlumen",
     "channel": "Paperlumen",
     "title": "Producir contenido"
   },
   "production": [
     {
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "key": "paperlumen",
       "channel": "Paperlumen",
       "title": "Producir contenido"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "key": "physics-elsewhere",
       "channel": "Physics Elsewhere",
       "title": "Producir contenido"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "key": "bloxfable",
       "channel": "BloxFable",
       "title": "Producir contenido"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "key": "velvet-block",
       "channel": "Velvet Block",
       "title": "Producir contenido"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "key": "penn",
       "channel": "Penn",
       "title": "EP02"
@@ -53,7 +53,7 @@
       ],
       "coveredThrough": "2026-12-23",
       "traffic": "VERDE",
-      "workDate": "2026-12-22",
+      "workDate": "2026-12-23",
       "feedState": "ok"
     },
     {
@@ -68,9 +68,9 @@
         "2026-12-17",
         "2026-12-18"
       ],
-      "coveredThrough": "2026-12-18",
+      "coveredThrough": "2026-12-19",
       "traffic": "ROJO",
-      "workDate": "2026-12-18",
+      "workDate": "2026-12-21",
       "feedState": "ok"
     },
     {
@@ -83,9 +83,9 @@
         "2026-12-17",
         "2026-12-18"
       ],
-      "coveredThrough": "2026-12-18",
+      "coveredThrough": "2026-12-19",
       "traffic": "ROJO",
-      "workDate": "2026-12-18",
+      "workDate": "2026-12-21",
       "feedState": "ok"
     },
     {
@@ -95,9 +95,9 @@
       "color": "#AD77DB",
       "publishedThisWeek": 0,
       "activeDays": [],
-      "coveredThrough": "2026-12-18",
+      "coveredThrough": "2026-12-19",
       "traffic": "ROJO",
-      "workDate": "2026-12-21",
+      "workDate": "2026-12-22",
       "feedState": "ok"
     },
     {
@@ -107,9 +107,9 @@
       "color": "#DF7685",
       "publishedThisWeek": 0,
       "activeDays": [],
-      "coveredThrough": "2026-12-18",
+      "coveredThrough": "2026-12-19",
       "traffic": "ROJO",
-      "workDate": "2026-12-21",
+      "workDate": "2026-12-22",
       "feedState": "ok"
     },
     {
