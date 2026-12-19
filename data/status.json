@@ -47,9 +47,10 @@
       "name": "Penn",
       "handle": "@PennDrawsHistory",
       "color": "#D99831",
-      "publishedThisWeek": 2,
+      "publishedThisWeek": 3,
       "activeDays": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "coveredThrough": "2026-12-23",
       "traffic": "VERDE",
@@ -61,12 +62,13 @@
       "name": "Paperlumen",
       "handle": "@paperlumen",
       "color": "#658DED",
-      "publishedThisWeek": 15,
+      "publishedThisWeek": 16,
       "activeDays": [
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "coveredThrough": "2026-12-19",
       "traffic": "ROJO",
@@ -223,13 +225,29 @@
         "key": "penn",
         "channel": "Penn",
         "color": "#D99831",
-        "published": 0,
-        "scheduled": 1,
+        "published": 1,
+        "scheduled": 0,
         "planned": 0,
         "videos": [
           {
-            "title": "Video programado",
-            "state": "scheduled"
+            "title": "Your Wisdom Teeth Aren't an Evolutionary Mistake #shorts",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=gbSYan9lGc8"
+          }
+        ]
+      },
+      {
+        "key": "paperlumen",
+        "channel": "Paperlumen",
+        "color": "#658DED",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Why This Chain Jumps UP Before Falling",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=-8b8JAypHvY"
           }
         ]
       }
