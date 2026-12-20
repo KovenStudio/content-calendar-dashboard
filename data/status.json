@@ -1,8 +1,8 @@
 {
-  "today": "2026-12-19",
+  "today": "2026-12-20",
   "weekStart": "2026-12-14",
   "dashboardUrl": "https://kovenstudio.github.io/content-calendar-dashboard/web/",
-  "daysOffRemaining": 2,
+  "daysOffRemaining": 1,
   "nextWork": {
     "date": "2026-12-21",
     "key": "paperlumen",
@@ -70,7 +70,7 @@
         "2026-12-18",
         "2026-12-19"
       ],
-      "coveredThrough": "2026-12-19",
+      "coveredThrough": "2026-12-20",
       "traffic": "ROJO",
       "workDate": "2026-12-21",
       "feedState": "ok"
@@ -85,7 +85,7 @@
         "2026-12-17",
         "2026-12-18"
       ],
-      "coveredThrough": "2026-12-19",
+      "coveredThrough": "2026-12-20",
       "traffic": "ROJO",
       "workDate": "2026-12-21",
       "feedState": "ok"
@@ -97,7 +97,7 @@
       "color": "#AD77DB",
       "publishedThisWeek": 0,
       "activeDays": [],
-      "coveredThrough": "2026-12-19",
+      "coveredThrough": "2026-12-20",
       "traffic": "ROJO",
       "workDate": "2026-12-22",
       "feedState": "ok"
@@ -109,7 +109,7 @@
       "color": "#DF7685",
       "publishedThisWeek": 0,
       "activeDays": [],
-      "coveredThrough": "2026-12-19",
+      "coveredThrough": "2026-12-20",
       "traffic": "ROJO",
       "workDate": "2026-12-22",
       "feedState": "ok"
@@ -125,6 +125,20 @@
       "traffic": "SIN DATOS",
       "workDate": null,
       "feedState": "Sin actualización"
+    },
+    {
+      "key": "outlast-lab",
+      "name": "Outlast Lab",
+      "handle": "@OutlastLab3D",
+      "color": "#66A89A",
+      "publishedThisWeek": 1,
+      "activeDays": [
+        "2026-12-19"
+      ],
+      "coveredThrough": null,
+      "traffic": "SIN DATOS",
+      "workDate": null,
+      "feedState": "ok"
     }
   ],
   "days": {
@@ -248,6 +262,21 @@
             "title": "Why This Chain Jumps UP Before Falling",
             "state": "published",
             "url": "https://www.youtube.com/watch?v=-8b8JAypHvY"
+          }
+        ]
+      },
+      {
+        "key": "outlast-lab",
+        "channel": "Outlast Lab",
+        "color": "#66A89A",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Nobody Came Out of Hatch Four",
+            "state": "published",
+            "url": "https://www.youtube.com/shorts/VBHhvd63qNw"
           }
         ]
       }
