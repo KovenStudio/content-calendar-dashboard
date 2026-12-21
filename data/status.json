@@ -1,8 +1,8 @@
 {
-  "today": "2026-12-20",
-  "weekStart": "2026-12-14",
+  "today": "2026-12-21",
+  "weekStart": "2026-12-21",
   "dashboardUrl": "https://kovenstudio.github.io/content-calendar-dashboard/web/",
-  "daysOffRemaining": 1,
+  "daysOffRemaining": 0,
   "nextWork": {
     "date": "2026-12-21",
     "key": "paperlumen",
@@ -47,13 +47,10 @@
       "name": "Penn",
       "handle": "@PennDrawsHistory",
       "color": "#D99831",
-      "publishedThisWeek": 3,
-      "activeDays": [
-        "2026-12-18",
-        "2026-12-19"
-      ],
+      "publishedThisWeek": 0,
+      "activeDays": [],
       "coveredThrough": "2026-12-23",
-      "traffic": "VERDE",
+      "traffic": "AMARILLO",
       "workDate": "2026-12-23",
       "feedState": "ok"
     },
@@ -62,15 +59,9 @@
       "name": "Paperlumen",
       "handle": "@paperlumen",
       "color": "#658DED",
-      "publishedThisWeek": 16,
-      "activeDays": [
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19"
-      ],
-      "coveredThrough": "2026-12-20",
+      "publishedThisWeek": 0,
+      "activeDays": [],
+      "coveredThrough": "2026-12-21",
       "traffic": "ROJO",
       "workDate": "2026-12-21",
       "feedState": "ok"
@@ -80,12 +71,9 @@
       "name": "Physics Elsewhere",
       "handle": "@physicselsewhere",
       "color": "#36A88A",
-      "publishedThisWeek": 10,
-      "activeDays": [
-        "2026-12-17",
-        "2026-12-18"
-      ],
-      "coveredThrough": "2026-12-20",
+      "publishedThisWeek": 0,
+      "activeDays": [],
+      "coveredThrough": "2026-12-21",
       "traffic": "ROJO",
       "workDate": "2026-12-21",
       "feedState": "ok"
@@ -97,7 +85,7 @@
       "color": "#AD77DB",
       "publishedThisWeek": 0,
       "activeDays": [],
-      "coveredThrough": "2026-12-20",
+      "coveredThrough": "2026-12-21",
       "traffic": "ROJO",
       "workDate": "2026-12-22",
       "feedState": "ok"
@@ -107,9 +95,11 @@
       "name": "Velvet Block",
       "handle": "@velvet-block",
       "color": "#DF7685",
-      "publishedThisWeek": 0,
-      "activeDays": [],
-      "coveredThrough": "2026-12-20",
+      "publishedThisWeek": 1,
+      "activeDays": [
+        "2026-12-21"
+      ],
+      "coveredThrough": "2026-12-21",
       "traffic": "ROJO",
       "workDate": "2026-12-22",
       "feedState": "ok"
@@ -131,10 +121,8 @@
       "name": "Outlast Lab",
       "handle": "@OutlastLab3D",
       "color": "#66A89A",
-      "publishedThisWeek": 1,
-      "activeDays": [
-        "2026-12-19"
-      ],
+      "publishedThisWeek": 0,
+      "activeDays": [],
       "coveredThrough": null,
       "traffic": "SIN DATOS",
       "workDate": null,
@@ -182,54 +170,39 @@
         "key": "physics-elsewhere",
         "channel": "Physics Elsewhere",
         "color": "#36A88A",
-        "published": 9,
-        "scheduled": 0,
+        "published": 2,
+        "scheduled": 5,
         "planned": 0,
         "videos": [
           {
             "title": "What If Air Stopped Carrying Sound?",
             "state": "published",
-            "url": "https://www.youtube.com/watch?v=IAa2EXhOB_Q"
+            "url": "https://www.youtube.com/shorts/IAa2EXhOB_Q"
           },
           {
-            "title": "What If Every Button Worked Three Seconds Late?",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=OnilVWgQ8To"
+            "title": "Video programado",
+            "state": "scheduled"
           },
           {
-            "title": "What If Glass Bent Like Paper?",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=W-tJOp4a9To"
+            "title": "Video programado",
+            "state": "scheduled"
           },
           {
-            "title": "What If Mirrors Were One Second Late?",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=pSn9AEWHhlE"
+            "title": "Video programado",
+            "state": "scheduled"
           },
           {
-            "title": "What If Raindrops Bounced Instead of Splashing?",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=pYo6FTfKwBc"
+            "title": "Video programado",
+            "state": "scheduled"
           },
           {
-            "title": "What If Shadows Had Weight?",
+            "title": "What If Wheels Were Square?",
             "state": "published",
-            "url": "https://www.youtube.com/watch?v=kW5BYgNbFqc"
+            "url": "https://www.youtube.com/shorts/qjjgK-rRQgQ"
           },
           {
-            "title": "What If Snowballs Could Not Melt Until Sunset?",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=mnVnuMO9fzU"
-          },
-          {
-            "title": "What If Your Bike Had Square Wheels?",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=qjjgK-rRQgQ"
-          },
-          {
-            "title": "What If Your Jeans Shrunk With Every Step?",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=JFl2HeAPwXs"
+            "title": "Video programado",
+            "state": "scheduled"
           }
         ]
       }
@@ -269,7 +242,7 @@
         "key": "outlast-lab",
         "channel": "Outlast Lab",
         "color": "#66A89A",
-        "published": 1,
+        "published": 2,
         "scheduled": 0,
         "planned": 0,
         "videos": [
@@ -277,6 +250,11 @@
             "title": "Nobody Came Out of Hatch Four",
             "state": "published",
             "url": "https://www.youtube.com/shorts/VBHhvd63qNw"
+          },
+          {
+            "title": "Nobody came out of trench 4 #animation",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=-s0J4tOW9L4"
           }
         ]
       }
@@ -293,6 +271,21 @@
           {
             "title": "Video programado",
             "state": "scheduled"
+          }
+        ]
+      },
+      {
+        "key": "velvet-block",
+        "channel": "Velvet Block",
+        "color": "#DF7685",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "How a Fighter Jet Ejection Seat Saves a Pilot",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=yYWA0CZEZfM"
           }
         ]
       }
@@ -429,7 +422,7 @@
           {
             "title": "What If Your Umbrella Kept Every Drop?",
             "state": "published",
-            "url": "https://www.youtube.com/watch?v=tReYChGvho8"
+            "url": "https://www.youtube.com/shorts/tReYChGvho8"
           }
         ]
       }
@@ -464,6 +457,28 @@
             "title": "In This World, Zero Vanishes",
             "state": "published",
             "url": "https://www.youtube.com/watch?v=nEqXUGVs4DM"
+          }
+        ]
+      }
+    ],
+    "2026-12-20": [
+      {
+        "key": "velvet-block",
+        "channel": "Velvet Block",
+        "color": "#DF7685",
+        "published": 2,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "How an Airbag Fires in 0.03 Seconds",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=gqr4OzeMFmo"
+          },
+          {
+            "title": "How Light Prints a 3nm Microchip",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=5SNm0tkaihM"
           }
         ]
       }
