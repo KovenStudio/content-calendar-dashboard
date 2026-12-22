@@ -1,41 +1,41 @@
 {
-  "today": "2026-12-21",
+  "today": "2026-12-22",
   "weekStart": "2026-12-21",
   "dashboardUrl": "https://kovenstudio.github.io/content-calendar-dashboard/web/",
   "daysOffRemaining": 0,
   "nextWork": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "key": "paperlumen",
     "channel": "Paperlumen",
     "title": "Producir contenido"
   },
   "production": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "key": "paperlumen",
       "channel": "Paperlumen",
       "title": "Producir contenido"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "key": "physics-elsewhere",
       "channel": "Physics Elsewhere",
       "title": "Producir contenido"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "key": "bloxfable",
       "channel": "BloxFable",
       "title": "Producir contenido"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "key": "velvet-block",
       "channel": "Velvet Block",
       "title": "Producir contenido"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "key": "penn",
       "channel": "Penn",
       "title": "EP02"
@@ -47,11 +47,13 @@
       "name": "Penn",
       "handle": "@PennDrawsHistory",
       "color": "#D99831",
-      "publishedThisWeek": 0,
-      "activeDays": [],
+      "publishedThisWeek": 1,
+      "activeDays": [
+        "2026-12-21"
+      ],
       "coveredThrough": "2026-12-23",
       "traffic": "AMARILLO",
-      "workDate": "2026-12-23",
+      "workDate": "2026-12-24",
       "feedState": "ok"
     },
     {
@@ -61,9 +63,9 @@
       "color": "#658DED",
       "publishedThisWeek": 0,
       "activeDays": [],
-      "coveredThrough": "2026-12-21",
+      "coveredThrough": "2026-12-22",
       "traffic": "ROJO",
-      "workDate": "2026-12-21",
+      "workDate": "2026-12-22",
       "feedState": "ok"
     },
     {
@@ -71,11 +73,13 @@
       "name": "Physics Elsewhere",
       "handle": "@physicselsewhere",
       "color": "#36A88A",
-      "publishedThisWeek": 0,
-      "activeDays": [],
-      "coveredThrough": "2026-12-21",
+      "publishedThisWeek": 2,
+      "activeDays": [
+        "2026-12-21"
+      ],
+      "coveredThrough": "2026-12-22",
       "traffic": "ROJO",
-      "workDate": "2026-12-21",
+      "workDate": "2026-12-22",
       "feedState": "ok"
     },
     {
@@ -85,9 +89,9 @@
       "color": "#AD77DB",
       "publishedThisWeek": 0,
       "activeDays": [],
-      "coveredThrough": "2026-12-21",
+      "coveredThrough": "2026-12-22",
       "traffic": "ROJO",
-      "workDate": "2026-12-22",
+      "workDate": "2026-12-23",
       "feedState": "ok"
     },
     {
@@ -95,13 +99,14 @@
       "name": "Velvet Block",
       "handle": "@velvet-block",
       "color": "#DF7685",
-      "publishedThisWeek": 1,
+      "publishedThisWeek": 7,
       "activeDays": [
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
-      "coveredThrough": "2026-12-21",
+      "coveredThrough": "2026-12-22",
       "traffic": "ROJO",
-      "workDate": "2026-12-22",
+      "workDate": "2026-12-23",
       "feedState": "ok"
     },
     {
@@ -162,7 +167,7 @@
           {
             "title": "Lightning Hit Their Rocket. Twice.",
             "state": "published",
-            "url": "https://www.youtube.com/watch?v=Ts1ulyLuMLA"
+            "url": "https://www.youtube.com/shorts/Ts1ulyLuMLA"
           }
         ]
       },
@@ -224,21 +229,6 @@
         ]
       },
       {
-        "key": "paperlumen",
-        "channel": "Paperlumen",
-        "color": "#658DED",
-        "published": 1,
-        "scheduled": 0,
-        "planned": 0,
-        "videos": [
-          {
-            "title": "Why This Chain Jumps UP Before Falling",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=-8b8JAypHvY"
-          }
-        ]
-      },
-      {
         "key": "outlast-lab",
         "channel": "Outlast Lab",
         "color": "#66A89A",
@@ -264,13 +254,34 @@
         "key": "penn",
         "channel": "Penn",
         "color": "#D99831",
-        "published": 0,
-        "scheduled": 1,
+        "published": 1,
+        "scheduled": 0,
         "planned": 0,
         "videos": [
           {
-            "title": "Video programado",
-            "state": "scheduled"
+            "title": "How Ancient Humans Cleaned Their Teeth Without Toothpaste #shorts",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=brDkRpsRdNo"
+          }
+        ]
+      },
+      {
+        "key": "physics-elsewhere",
+        "channel": "Physics Elsewhere",
+        "color": "#36A88A",
+        "published": 2,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "You Get a 5% Raise... and End Up Broke by December",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=KhrSduhzegQ"
+          },
+          {
+            "title": "You Get a 5% Raise... For 11 Seconds #shorts",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=cW2tvkZzRiA"
           }
         ]
       },
@@ -278,7 +289,7 @@
         "key": "velvet-block",
         "channel": "Velvet Block",
         "color": "#DF7685",
-        "published": 1,
+        "published": 6,
         "scheduled": 0,
         "planned": 0,
         "videos": [
@@ -286,6 +297,31 @@
             "title": "How a Fighter Jet Ejection Seat Saves a Pilot",
             "state": "published",
             "url": "https://www.youtube.com/watch?v=yYWA0CZEZfM"
+          },
+          {
+            "title": "How a Mechanical Watch Runs With Zero Battery",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=TPRKyl6yb9Q"
+          },
+          {
+            "title": "How Noise-Canceling Headphones Erase Sound",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=E0HNu3oltxA"
+          },
+          {
+            "title": "How Woven Armor Stops a Supersonic Bullet",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=ZBSFO7COiLo"
+          },
+          {
+            "title": "The 660-Ton Ball Saving Skyscrapers From Typhoons",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=41tKL_yuWS0"
+          },
+          {
+            "title": "Why a 3,300°C Rocket Nozzle Doesn't Melt",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=mF9kXAUrOXE"
           }
         ]
       }
@@ -306,111 +342,7 @@
         ]
       }
     ],
-    "2026-12-15": [
-      {
-        "key": "paperlumen",
-        "channel": "Paperlumen",
-        "color": "#658DED",
-        "published": 1,
-        "scheduled": 0,
-        "planned": 0,
-        "videos": [
-          {
-            "title": "The Cone That Rolled Uphill",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=sas2L5bXBFs"
-          }
-        ]
-      }
-    ],
-    "2026-12-16": [
-      {
-        "key": "paperlumen",
-        "channel": "Paperlumen",
-        "color": "#658DED",
-        "published": 10,
-        "scheduled": 0,
-        "planned": 0,
-        "videos": [
-          {
-            "title": "She Locked Herself in a Barrel to Pay Rent",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=3i-VMFiEibA"
-          },
-          {
-            "title": "The Bridge That Lost Its Supports",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=td3CvOP2sv8"
-          },
-          {
-            "title": "The Man Who Flew a Lawn Chair",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=VsvsdN7RY4s"
-          },
-          {
-            "title": "The Orange That Sank When It Got Lighter",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=Jic4oEzoMDM"
-          },
-          {
-            "title": "The Paper Race",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=cILajojRBbY"
-          },
-          {
-            "title": "The Wheel That Lost Before It Moved",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=FkRi85P2UGk"
-          },
-          {
-            "title": "Why a Hiker Put His Drink in a Sock",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=JhMhkTX93u4"
-          },
-          {
-            "title": "Why a Spoon Sounds Like a Bell Through a String",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=hBtF3_O3elg"
-          },
-          {
-            "title": "Why These Forks Refuse to Fall",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=jmU2lxcd_lg"
-          },
-          {
-            "title": "Why This Spinning Wheel Falls Sideways",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=FEkaDODN3Wc"
-          }
-        ]
-      }
-    ],
     "2026-12-17": [
-      {
-        "key": "paperlumen",
-        "channel": "Paperlumen",
-        "color": "#658DED",
-        "published": 3,
-        "scheduled": 0,
-        "planned": 0,
-        "videos": [
-          {
-            "title": "All 4 Engines Died at 37,000 Feet",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=YBKs-BWiQpA"
-          },
-          {
-            "title": "He Carried a Man Across Niagara on a Rope",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=eu1RLmXTRS4"
-          },
-          {
-            "title": "Why an Orange Sinks After You Peel It",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=oFY7Z8Torww"
-          }
-        ]
-      },
       {
         "key": "physics-elsewhere",
         "channel": "Physics Elsewhere",
@@ -479,6 +411,23 @@
             "title": "How Light Prints a 3nm Microchip",
             "state": "published",
             "url": "https://www.youtube.com/watch?v=5SNm0tkaihM"
+          }
+        ]
+      }
+    ],
+    "2026-12-22": [
+      {
+        "key": "velvet-block",
+        "channel": "Velvet Block",
+        "color": "#DF7685",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "How Light Crosses the Ocean Floor",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=iQ5LFsbc1HE"
           }
         ]
       }
