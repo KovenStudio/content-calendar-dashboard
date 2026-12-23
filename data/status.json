@@ -1,44 +1,44 @@
 {
-  "today": "2026-12-22",
+  "today": "2026-12-23",
   "weekStart": "2026-12-21",
   "dashboardUrl": "https://kovenstudio.github.io/content-calendar-dashboard/web/",
   "daysOffRemaining": 0,
   "nextWork": {
-    "date": "2026-12-22",
-    "key": "paperlumen",
-    "channel": "Paperlumen",
-    "title": "Producir contenido"
+    "date": "2026-12-23",
+    "key": "penn",
+    "channel": "Penn",
+    "title": "EP02"
   },
   "production": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
+      "key": "penn",
+      "channel": "Penn",
+      "title": "EP02"
+    },
+    {
+      "date": "2026-12-24",
       "key": "paperlumen",
       "channel": "Paperlumen",
       "title": "Producir contenido"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "key": "physics-elsewhere",
       "channel": "Physics Elsewhere",
       "title": "Producir contenido"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-25",
       "key": "bloxfable",
       "channel": "BloxFable",
       "title": "Producir contenido"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-25",
       "key": "velvet-block",
       "channel": "Velvet Block",
       "title": "Producir contenido"
-    },
-    {
-      "date": "2026-12-24",
-      "key": "penn",
-      "channel": "Penn",
-      "title": "EP02"
     }
   ],
   "channels": [
@@ -47,13 +47,14 @@
       "name": "Penn",
       "handle": "@PennDrawsHistory",
       "color": "#D99831",
-      "publishedThisWeek": 1,
+      "publishedThisWeek": 3,
       "activeDays": [
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "coveredThrough": "2026-12-23",
-      "traffic": "AMARILLO",
-      "workDate": "2026-12-24",
+      "traffic": "ROJO",
+      "workDate": "2026-12-23",
       "feedState": "ok"
     },
     {
@@ -63,9 +64,9 @@
       "color": "#658DED",
       "publishedThisWeek": 0,
       "activeDays": [],
-      "coveredThrough": "2026-12-22",
+      "coveredThrough": "2026-12-23",
       "traffic": "ROJO",
-      "workDate": "2026-12-22",
+      "workDate": "2026-12-24",
       "feedState": "ok"
     },
     {
@@ -77,9 +78,9 @@
       "activeDays": [
         "2026-12-21"
       ],
-      "coveredThrough": "2026-12-22",
+      "coveredThrough": "2026-12-23",
       "traffic": "ROJO",
-      "workDate": "2026-12-22",
+      "workDate": "2026-12-24",
       "feedState": "ok"
     },
     {
@@ -87,11 +88,13 @@
       "name": "BloxFable",
       "handle": "@bloxfable-e1i",
       "color": "#AD77DB",
-      "publishedThisWeek": 0,
-      "activeDays": [],
-      "coveredThrough": "2026-12-22",
+      "publishedThisWeek": 1,
+      "activeDays": [
+        "2026-12-22"
+      ],
+      "coveredThrough": "2026-12-23",
       "traffic": "ROJO",
-      "workDate": "2026-12-23",
+      "workDate": "2026-12-25",
       "feedState": "ok"
     },
     {
@@ -99,14 +102,14 @@
       "name": "Velvet Block",
       "handle": "@velvet-block",
       "color": "#DF7685",
-      "publishedThisWeek": 7,
+      "publishedThisWeek": 10,
       "activeDays": [
         "2026-12-21",
         "2026-12-22"
       ],
-      "coveredThrough": "2026-12-22",
+      "coveredThrough": "2026-12-23",
       "traffic": "ROJO",
-      "workDate": "2026-12-23",
+      "workDate": "2026-12-25",
       "feedState": "ok"
     },
     {
@@ -126,8 +129,10 @@
       "name": "Outlast Lab",
       "handle": "@OutlastLab3D",
       "color": "#66A89A",
-      "publishedThisWeek": 0,
-      "activeDays": [],
+      "publishedThisWeek": 2,
+      "activeDays": [
+        "2026-12-22"
+      ],
       "coveredThrough": null,
       "traffic": "SIN DATOS",
       "workDate": null,
@@ -326,6 +331,93 @@
         ]
       }
     ],
+    "2026-12-22": [
+      {
+        "key": "penn",
+        "channel": "Penn",
+        "color": "#D99831",
+        "published": 2,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "I Woke Up in 2011 at Age 11 — With Two Deadlines #shorts",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=kz6IoBGJVxM"
+          },
+          {
+            "title": "I Woke Up in 2011 With 2026 AI (And Almost Failed Twice)",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=-6ShrVxNP_4"
+          }
+        ]
+      },
+      {
+        "key": "bloxfable",
+        "channel": "BloxFable",
+        "color": "#AD77DB",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "He Unplugged the Telegraph. It Kept Working.",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=Bz4VvObxgkE"
+          }
+        ]
+      },
+      {
+        "key": "velvet-block",
+        "channel": "Velvet Block",
+        "color": "#DF7685",
+        "published": 4,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "How a Key Unlocks a Door in 0.5 Seconds",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=iKWzAaCRwzA"
+          },
+          {
+            "title": "How Light Crosses the Ocean Floor",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=iQ5LFsbc1HE"
+          },
+          {
+            "title": "Inside a 15,000 RPM F1 Hybrid Engine",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=PRHc7olcnu8"
+          },
+          {
+            "title": "Inside an MRI: The -269°C Superconducting Magnet",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=NJs4q-uckgo"
+          }
+        ]
+      },
+      {
+        "key": "outlast-lab",
+        "channel": "Outlast Lab",
+        "color": "#66A89A",
+        "published": 2,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "The Dead Street Speaker Answered Me in Her Voice",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=l3X8vBQeYSQ"
+          },
+          {
+            "title": "The Tape Stopped. Her Voice Kept Talking.",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=K5-i5OhHRiM"
+          }
+        ]
+      }
+    ],
     "2026-12-23": [
       {
         "key": "penn",
@@ -411,23 +503,6 @@
             "title": "How Light Prints a 3nm Microchip",
             "state": "published",
             "url": "https://www.youtube.com/watch?v=5SNm0tkaihM"
-          }
-        ]
-      }
-    ],
-    "2026-12-22": [
-      {
-        "key": "velvet-block",
-        "channel": "Velvet Block",
-        "color": "#DF7685",
-        "published": 1,
-        "scheduled": 0,
-        "planned": 0,
-        "videos": [
-          {
-            "title": "How Light Crosses the Ocean Floor",
-            "state": "published",
-            "url": "https://www.youtube.com/watch?v=iQ5LFsbc1HE"
           }
         ]
       }
