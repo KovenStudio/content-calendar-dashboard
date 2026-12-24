@@ -1,21 +1,15 @@
 {
-  "today": "2026-12-23",
+  "today": "2026-12-24",
   "weekStart": "2026-12-21",
   "dashboardUrl": "https://kovenstudio.github.io/content-calendar-dashboard/web/",
   "daysOffRemaining": 0,
   "nextWork": {
-    "date": "2026-12-23",
-    "key": "penn",
-    "channel": "Penn",
-    "title": "EP02"
+    "date": "2026-12-24",
+    "key": "paperlumen",
+    "channel": "Paperlumen",
+    "title": "Producir contenido"
   },
   "production": [
-    {
-      "date": "2026-12-23",
-      "key": "penn",
-      "channel": "Penn",
-      "title": "EP02"
-    },
     {
       "date": "2026-12-24",
       "key": "paperlumen",
@@ -39,6 +33,12 @@
       "key": "velvet-block",
       "channel": "Velvet Block",
       "title": "Producir contenido"
+    },
+    {
+      "date": "2026-12-28",
+      "key": "penn",
+      "channel": "Penn",
+      "title": "EP02"
     }
   ],
   "channels": [
@@ -47,14 +47,15 @@
       "name": "Penn",
       "handle": "@PennDrawsHistory",
       "color": "#D99831",
-      "publishedThisWeek": 3,
+      "publishedThisWeek": 4,
       "activeDays": [
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
-      "coveredThrough": "2026-12-23",
-      "traffic": "ROJO",
-      "workDate": "2026-12-23",
+      "coveredThrough": "2026-12-28",
+      "traffic": "VERDE",
+      "workDate": "2026-12-28",
       "feedState": "ok"
     },
     {
@@ -62,9 +63,12 @@
       "name": "Paperlumen",
       "handle": "@paperlumen",
       "color": "#658DED",
-      "publishedThisWeek": 0,
-      "activeDays": [],
-      "coveredThrough": "2026-12-23",
+      "publishedThisWeek": 2,
+      "activeDays": [
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "coveredThrough": "2026-12-24",
       "traffic": "ROJO",
       "workDate": "2026-12-24",
       "feedState": "ok"
@@ -78,7 +82,7 @@
       "activeDays": [
         "2026-12-21"
       ],
-      "coveredThrough": "2026-12-23",
+      "coveredThrough": "2026-12-24",
       "traffic": "ROJO",
       "workDate": "2026-12-24",
       "feedState": "ok"
@@ -88,12 +92,13 @@
       "name": "BloxFable",
       "handle": "@bloxfable-e1i",
       "color": "#AD77DB",
-      "publishedThisWeek": 1,
+      "publishedThisWeek": 2,
       "activeDays": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
-      "coveredThrough": "2026-12-23",
-      "traffic": "ROJO",
+      "coveredThrough": "2026-12-28",
+      "traffic": "VERDE",
       "workDate": "2026-12-25",
       "feedState": "ok"
     },
@@ -102,12 +107,13 @@
       "name": "Velvet Block",
       "handle": "@velvet-block",
       "color": "#DF7685",
-      "publishedThisWeek": 10,
+      "publishedThisWeek": 11,
       "activeDays": [
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
-      "coveredThrough": "2026-12-23",
+      "coveredThrough": "2026-12-24",
       "traffic": "ROJO",
       "workDate": "2026-12-25",
       "feedState": "ok"
@@ -129,9 +135,10 @@
       "name": "Outlast Lab",
       "handle": "@OutlastLab3D",
       "color": "#66A89A",
-      "publishedThisWeek": 2,
+      "publishedThisWeek": 3,
       "activeDays": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "coveredThrough": null,
       "traffic": "SIN DATOS",
@@ -353,6 +360,21 @@
         ]
       },
       {
+        "key": "paperlumen",
+        "channel": "Paperlumen",
+        "color": "#658DED",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Your Stuff Goes Through 4 Tiny Doors. One Runs on Rain.",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=aBKdAU_v3VQ"
+          }
+        ]
+      },
+      {
         "key": "bloxfable",
         "channel": "BloxFable",
         "color": "#AD77DB",
@@ -423,6 +445,161 @@
         "key": "penn",
         "channel": "Penn",
         "color": "#D99831",
+        "published": 1,
+        "scheduled": 1,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Video programado",
+            "state": "scheduled"
+          },
+          {
+            "title": "Why I Couldn’t Buy Bitcoin With 2026 AI in 2011 #shorts",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=aXO_y7H7iZc"
+          }
+        ]
+      },
+      {
+        "key": "paperlumen",
+        "channel": "Paperlumen",
+        "color": "#658DED",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "The Moon Un-Parked a 400-Meter Ship",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=AKh0-ETI8KY"
+          }
+        ]
+      },
+      {
+        "key": "bloxfable",
+        "channel": "BloxFable",
+        "color": "#AD77DB",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "The Lake That Drained Into a Salt Mine",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=_UHNQ-TF3-0"
+          }
+        ]
+      },
+      {
+        "key": "velvet-block",
+        "channel": "Velvet Block",
+        "color": "#DF7685",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "How a Lighter Sparks With Zero Battery",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=uaHyRp39ckE"
+          }
+        ]
+      },
+      {
+        "key": "outlast-lab",
+        "channel": "Outlast Lab",
+        "color": "#66A89A",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "She Found the Evacuation Order Before the Storm",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=5OELUY0DIGM"
+          }
+        ]
+      }
+    ],
+    "2026-12-25": [
+      {
+        "key": "penn",
+        "channel": "Penn",
+        "color": "#D99831",
+        "published": 0,
+        "scheduled": 1,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Video programado",
+            "state": "scheduled"
+          }
+        ]
+      },
+      {
+        "key": "bloxfable",
+        "channel": "BloxFable",
+        "color": "#AD77DB",
+        "published": 0,
+        "scheduled": 1,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Video programado",
+            "state": "scheduled"
+          }
+        ]
+      }
+    ],
+    "2026-12-27": [
+      {
+        "key": "penn",
+        "channel": "Penn",
+        "color": "#D99831",
+        "published": 0,
+        "scheduled": 1,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Video programado",
+            "state": "scheduled"
+          }
+        ]
+      },
+      {
+        "key": "bloxfable",
+        "channel": "BloxFable",
+        "color": "#AD77DB",
+        "published": 0,
+        "scheduled": 1,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Video programado",
+            "state": "scheduled"
+          }
+        ]
+      }
+    ],
+    "2026-12-28": [
+      {
+        "key": "penn",
+        "channel": "Penn",
+        "color": "#D99831",
+        "published": 0,
+        "scheduled": 1,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Video programado",
+            "state": "scheduled"
+          }
+        ]
+      },
+      {
+        "key": "bloxfable",
+        "channel": "BloxFable",
+        "color": "#AD77DB",
         "published": 0,
         "scheduled": 1,
         "planned": 0,
@@ -464,6 +641,38 @@
             "title": "Everyone Had a Safe Sector Except Me #Shorts",
             "state": "published",
             "url": "https://www.youtube.com/watch?v=AC745KT0o6U"
+          }
+        ]
+      }
+    ],
+    "2026-12-24": [
+      {
+        "key": "bloxfable",
+        "channel": "BloxFable",
+        "color": "#AD77DB",
+        "published": 0,
+        "scheduled": 1,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Video programado",
+            "state": "scheduled"
+          }
+        ]
+      }
+    ],
+    "2026-12-26": [
+      {
+        "key": "bloxfable",
+        "channel": "BloxFable",
+        "color": "#AD77DB",
+        "published": 0,
+        "scheduled": 1,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Video programado",
+            "state": "scheduled"
           }
         ]
       }
