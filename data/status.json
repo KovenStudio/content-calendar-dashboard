@@ -1,41 +1,41 @@
 {
-  "today": "2026-12-24",
+  "today": "2026-12-25",
   "weekStart": "2026-12-21",
   "dashboardUrl": "https://kovenstudio.github.io/content-calendar-dashboard/web/",
   "daysOffRemaining": 0,
   "nextWork": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "key": "paperlumen",
     "channel": "Paperlumen",
     "title": "Producir contenido"
   },
   "production": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "key": "paperlumen",
       "channel": "Paperlumen",
       "title": "Producir contenido"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "key": "physics-elsewhere",
       "channel": "Physics Elsewhere",
       "title": "Producir contenido"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "key": "bloxfable",
       "channel": "BloxFable",
       "title": "Producir contenido"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "key": "velvet-block",
       "channel": "Velvet Block",
       "title": "Producir contenido"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "key": "penn",
       "channel": "Penn",
       "title": "EP02"
@@ -55,7 +55,7 @@
       ],
       "coveredThrough": "2026-12-28",
       "traffic": "VERDE",
-      "workDate": "2026-12-28",
+      "workDate": "2026-12-29",
       "feedState": "ok"
     },
     {
@@ -63,14 +63,15 @@
       "name": "Paperlumen",
       "handle": "@paperlumen",
       "color": "#658DED",
-      "publishedThisWeek": 2,
+      "publishedThisWeek": 3,
       "activeDays": [
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
-      "coveredThrough": "2026-12-24",
+      "coveredThrough": "2026-12-25",
       "traffic": "ROJO",
-      "workDate": "2026-12-24",
+      "workDate": "2026-12-25",
       "feedState": "ok"
     },
     {
@@ -78,13 +79,14 @@
       "name": "Physics Elsewhere",
       "handle": "@physicselsewhere",
       "color": "#36A88A",
-      "publishedThisWeek": 2,
+      "publishedThisWeek": 3,
       "activeDays": [
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-24"
       ],
-      "coveredThrough": "2026-12-24",
+      "coveredThrough": "2026-12-25",
       "traffic": "ROJO",
-      "workDate": "2026-12-24",
+      "workDate": "2026-12-25",
       "feedState": "ok"
     },
     {
@@ -92,14 +94,15 @@
       "name": "BloxFable",
       "handle": "@bloxfable-e1i",
       "color": "#AD77DB",
-      "publishedThisWeek": 2,
+      "publishedThisWeek": 3,
       "activeDays": [
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "coveredThrough": "2026-12-28",
       "traffic": "VERDE",
-      "workDate": "2026-12-25",
+      "workDate": "2026-12-28",
       "feedState": "ok"
     },
     {
@@ -107,15 +110,16 @@
       "name": "Velvet Block",
       "handle": "@velvet-block",
       "color": "#DF7685",
-      "publishedThisWeek": 11,
+      "publishedThisWeek": 12,
       "activeDays": [
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
-      "coveredThrough": "2026-12-24",
+      "coveredThrough": "2026-12-25",
       "traffic": "ROJO",
-      "workDate": "2026-12-25",
+      "workDate": "2026-12-28",
       "feedState": "ok"
     },
     {
@@ -135,10 +139,11 @@
       "name": "Outlast Lab",
       "handle": "@OutlastLab3D",
       "color": "#66A89A",
-      "publishedThisWeek": 3,
+      "publishedThisWeek": 5,
       "activeDays": [
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "coveredThrough": null,
       "traffic": "SIN DATOS",
@@ -611,6 +616,88 @@
         ]
       }
     ],
+    "2026-12-24": [
+      {
+        "key": "paperlumen",
+        "channel": "Paperlumen",
+        "color": "#658DED",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Somebody Paid Almost $4 Million to Skip a Line of Boats",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=6tNnofzKf7k"
+          }
+        ]
+      },
+      {
+        "key": "physics-elsewhere",
+        "channel": "Physics Elsewhere",
+        "color": "#36A88A",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Your Boss Gives You a 5% Raise, Then Your Coworker Quits #shorts",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=x5c8xoP051Y"
+          }
+        ]
+      },
+      {
+        "key": "bloxfable",
+        "channel": "BloxFable",
+        "color": "#AD77DB",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "They Blew Up A Whale. It Went Badly.",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=web0OeZgAXs"
+          }
+        ]
+      },
+      {
+        "key": "velvet-block",
+        "channel": "Velvet Block",
+        "color": "#DF7685",
+        "published": 1,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "How a Vending Machine Spots a Fake Coin",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=d2sAg_TZV9I"
+          }
+        ]
+      },
+      {
+        "key": "outlast-lab",
+        "channel": "Outlast Lab",
+        "color": "#66A89A",
+        "published": 2,
+        "scheduled": 0,
+        "planned": 0,
+        "videos": [
+          {
+            "title": "Google's Gemini Titanium Isn't for Everyone",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=LspfpUE8Fxc"
+          },
+          {
+            "title": "Stop Repeating the Same AI Prompt",
+            "state": "published",
+            "url": "https://www.youtube.com/watch?v=qu-reO5r8v4"
+          }
+        ]
+      }
+    ],
     "2026-12-17": [
       {
         "key": "physics-elsewhere",
@@ -641,22 +728,6 @@
             "title": "Everyone Had a Safe Sector Except Me #Shorts",
             "state": "published",
             "url": "https://www.youtube.com/watch?v=AC745KT0o6U"
-          }
-        ]
-      }
-    ],
-    "2026-12-24": [
-      {
-        "key": "bloxfable",
-        "channel": "BloxFable",
-        "color": "#AD77DB",
-        "published": 0,
-        "scheduled": 1,
-        "planned": 0,
-        "videos": [
-          {
-            "title": "Video programado",
-            "state": "scheduled"
           }
         ]
       }
